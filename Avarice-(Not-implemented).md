@@ -13,4 +13,4 @@ Meaning money loving, this enchantment will use the player's balance to repair i
 
 
 **Formula (Not final)**
-Money = (ValueOfItem / 99) / enchantmentLevel
+* Money = (ValueOfItem / 99) / enchantmentLevel
