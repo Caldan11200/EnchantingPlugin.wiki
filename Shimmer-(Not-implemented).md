@@ -4,5 +4,10 @@ Every wanted to make something look enchanted, like a poisonous potato? No? Just
 
 ***
 
+**Incompatible with:**
+* All enchantments
+
+***
+
 **Can be applied to:**
 * Anything
