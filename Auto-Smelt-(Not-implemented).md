@@ -2,7 +2,11 @@ Automatically smelts mined blocks. i.e. Mining iron ore will drop an iron ingot 
 
 **Max Level:** 1
 
-**Incompatible with:** Fortune & Silk Touch
+***
+
+**Incompatible with:** 
+* Fortune 
+* Silk Touch
 
 ***
 
