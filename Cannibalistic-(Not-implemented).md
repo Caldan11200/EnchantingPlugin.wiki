@@ -5,4 +5,4 @@ Are you tired of getting sick after eating the flesh of your fellow species? Wel
 ***
 
 **Can be applied to:**
-*Helmets
+* Helmets
