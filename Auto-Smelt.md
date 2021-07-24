@@ -7,6 +7,7 @@ Automatically smelts mined blocks. i.e. Mining iron ore will drop an iron ingot 
 **Incompatible with:** 
 * Fortune 
 * Silk Touch
+* Telepathy
 
 ***
 
