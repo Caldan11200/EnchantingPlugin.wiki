@@ -4,6 +4,11 @@ Instantly teleports drops from broken blocks and killed mobs directly into your 
 
 ***
 
+**Incompatible with:**
+* Auto Smelt
+
+***
+
 
 **Can be applied to:**
 * Axes
