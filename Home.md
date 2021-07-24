@@ -7,7 +7,7 @@ See below for various pages relating to this plugin
 - How to make a bug report
 
 # Enchantments
-- [Auto Smelt](https://github.com/Caldan11200/EnchantingPlugin/wiki/Auto-Smelt-(Not-implemented))
+- [Auto Smelt](https://github.com/Caldan11200/EnchantingPlugin/wiki/Auto-Smelt)
 - [Avarice](https://github.com/Caldan11200/EnchantingPlugin/wiki/Avarice-(Not-implemented))
 - [Backpack](https://github.com/Caldan11200/EnchantingPlugin/wiki/Backpack-(Not-implemented))
 - [Cannibalistic](https://github.com/Caldan11200/EnchantingPlugin/wiki/Cannibalistic-(Not-implemented))
